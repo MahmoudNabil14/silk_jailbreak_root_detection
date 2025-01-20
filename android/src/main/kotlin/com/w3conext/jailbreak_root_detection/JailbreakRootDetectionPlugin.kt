@@ -76,6 +76,7 @@ class JailbreakRootDetectionPlugin : FlutterPlugin, MethodCallHandler, ActivityA
 
             QLog.LOGGING_LEVEL = QLog.NONE;
 
+
             val issues = mutableListOf<String>()
             if (RootedCheck.isJailBroken(activity)) {
                 issues.add("jailbreak")

@@ -26,6 +26,7 @@ object RootedCheck {
     @Suppress("DEPRECATION")
     private fun rootBeerCheck(context: Context?): Boolean {
         val rootBeer = RootBeer(context)
+        rootBeer.setLogging(false)
         val rv: Boolean =
             if (Build.BRAND.contains(ONEPLUS) || Build.BRAND.contains(MOTO) || Build.BRAND.contains(
                     XIAOMI
