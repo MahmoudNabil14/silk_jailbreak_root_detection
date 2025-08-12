@@ -10,10 +10,9 @@ import UIKit
 
 
 extension UIDevice {
-     if targetEnvironment(simulator)
-           return true
-           else
-           return false
+    var isSimulator: Bool {
+        return TARGET_OS_SIMULATOR != 0
+    }
     
     var isJailBroken: Bool {
         get {
