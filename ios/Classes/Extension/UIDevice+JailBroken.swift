@@ -8,10 +8,12 @@
 import Foundation
 import UIKit
 
+
 extension UIDevice {
-    var isSimulator: Bool {
-        return TARGET_OS_SIMULATOR != 0
-    }
+     if targetEnvironment(simulator)
+           return true
+           else
+           return false
     
     var isJailBroken: Bool {
         get {
